@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LAST CALL · 블랙박스</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="logo">LAST CALL <span>✈</span></div>
+  <nav class="main">
+    <a href="index.html">여정</a>
+    <a href="dispatch.html">디스패치</a>
+    <a href="meetups.html">밋업</a>
+    <a href="blackbox.html" class="active">블랙박스</a>
+    <a href="magazine.html">매거진</a>
+  </nav>
+  <a href="meetups.html#gate" class="btn btn-primary">체크인</a>
+</header>
+
+<div class="ticker">
+  <div class="ticker-track">
+    <span>GATE 준비 · 지금 <b>체크인 중</b> · 전면 무료</span>
+    <span>GATE 지원 · <b>LAST CALL</b> — 마감 임박</span>
+    <span>GATE 선정 · 이륙 성공 라운지 OPEN</span>
+    <span>GATE 수행 · 비행 중 · 월간 기내식 토크</span>
+    <span>GATE 정산 · 착륙·수하물 찾는 곳</span>
+    <span>정산을 마치면 <b>다음 여정</b>으로 재탑승</span>
+    <span>GATE 준비 · 지금 <b>체크인 중</b> · 전면 무료</span>
+    <span>GATE 지원 · <b>LAST CALL</b> — 마감 임박</span>
+    <span>GATE 선정 · 이륙 성공 라운지 OPEN</span>
+    <span>GATE 수행 · 비행 중 · 월간 기내식 토크</span>
+    <span>GATE 정산 · 착륙·수하물 찾는 곳</span>
+    <span>정산을 마치면 <b>다음 여정</b>으로 재탑승</span>
+  </div>
+</div>
+
+<section style="padding-top:48px;">
+  <div class="wrap">
+    <div class="breadcrumb">BLACK BOX · 익명 기록장치</div>
+    <h1>말하지 못했던 순간들의 기록</h1>
+    <p class="sub wide">이름을 남기지 않아도 됩니다. 지금 막힌 지점, 힘든 지점을 여기에 남기세요. 같은 여정을 지나는 사람들이 조용히 공감합니다.</p>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="wrap">
+    <div class="blackbox-composer">
+      <div class="k mono">ANONYMOUS · NO NAME REQUIRED</div>
+      <textarea id="bbInput" placeholder="지금 어떤 게 막막한가요? 이름 없이, 편하게 남겨주세요."></textarea>
+      <div class="blackbox-composer-foot">
+        <select id="bbGate" class="bb-select">
+          <option value="전체">전체</option>
+          <option value="준비">준비</option>
+          <option value="지원">지원</option>
+          <option value="선정">선정</option>
+        </select>
+        <button id="bbSubmit" class="btn btn-dark">익명으로 기록하기</button>
+      </div>
+    </div>
+
+    <div class="eyebrow" style="margin-top:40px;">Black Box Log</div>
+    <h2>먼저 남겨진 기록들</h2>
+    <div id="bbList" class="blackbox-list"></div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-row">
+      <div class="logo">LAST CALL ✈</div>
+      <nav class="main">
+        <a href="index.html">여정</a>
+        <a href="dispatch.html">디스패치</a>
+        <a href="meetups.html">밋업</a>
+        <a href="blackbox.html">블랙박스</a>
+        <a href="magazine.html">매거진</a>
+      </nav>
+    </div>
+    <div class="footer-copy">© LAST CALL · No emergency exit. The only way out is the deadline.</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
