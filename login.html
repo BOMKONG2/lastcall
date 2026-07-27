@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LAST CALL · 체크인</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site">
+  <a href="index.html" class="logo">LAST CALL <span>✈</span></a>
+  <nav class="main">
+    <a href="index.html">여정</a>
+    <a href="dispatch.html">디스패치</a>
+    <a href="meetups.html">밋업</a>
+    <a href="blackbox.html">블랙박스</a>
+    <a href="magazine.html">매거진</a>
+  </nav>
+</header>
+
+<div class="ticker">
+  <div class="ticker-track">
+    <span>GATE 준비 · 지금 <b>체크인 중</b> · 전면 무료</span>
+    <span>GATE 지원 · <b>LAST CALL</b> — 마감 임박</span>
+    <span>GATE 선정 · 이륙 성공 라운지 OPEN</span>
+    <span>GATE 수행 · 비행 중 · 월간 기내식 토크</span>
+    <span>GATE 정산 · 착륙·수하물 찾는 곳</span>
+    <span>정산을 마치면 <b>다음 여정</b>으로 재탑승</span>
+    <span>GATE 준비 · 지금 <b>체크인 중</b> · 전면 무료</span>
+    <span>GATE 지원 · <b>LAST CALL</b> — 마감 임박</span>
+    <span>GATE 선정 · 이륙 성공 라운지 OPEN</span>
+    <span>GATE 수행 · 비행 중 · 월간 기내식 토크</span>
+    <span>GATE 정산 · 착륙·수하물 찾는 곳</span>
+    <span>정산을 마치면 <b>다음 여정</b>으로 재탑승</span>
+  </div>
+</div>
+
+<section style="padding-top:56px;">
+  <div class="wrap" style="max-width:460px;">
+    <div class="breadcrumb center">LOGIN · 탑승 수속</div>
+    <h1 class="center" style="font-size:30px;">탑승 수속을 시작합니다</h1>
+    <p class="sub center wide">로그인하거나 새로 가입하고 지금 게이트부터 시작하세요.</p>
+
+    <div class="auth-card">
+      <div class="auth-tabs">
+        <button class="pill-tab active" data-auth="login">로그인</button>
+        <button class="pill-tab" data-auth="signup">회원가입</button>
+      </div>
+
+      <form class="auth-form" data-auth-panel="login">
+        <label>이메일<input type="email" placeholder="you@email.com"></label>
+        <label>비밀번호<input type="password" placeholder="••••••••"></label>
+        <button type="button" class="btn btn-solid" style="width:100%;justify-content:center;margin-top:8px;">로그인</button>
+      </form>
+
+      <form class="auth-form" data-auth-panel="signup" style="display:none;">
+        <label>이름<input type="text" placeholder="홍길동"></label>
+        <label>이메일<input type="email" placeholder="you@email.com"></label>
+        <label>비밀번호<input type="password" placeholder="••••••••"></label>
+        <button type="button" class="btn btn-solid" style="width:100%;justify-content:center;margin-top:8px;">회원가입</button>
+      </form>
+
+      <p class="auth-note">* 데모 화면입니다. 실제 로그인·회원가입 기능은 준비 중입니다.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-row">
+      <a href="index.html" class="logo">LAST CALL ✈</a>
+      <nav class="main">
+        <a href="index.html">여정</a>
+        <a href="dispatch.html">디스패치</a>
+        <a href="meetups.html">밋업</a>
+        <a href="blackbox.html">블랙박스</a>
+        <a href="magazine.html">매거진</a>
+      </nav>
+    </div>
+    <div class="footer-copy">© LAST CALL · No emergency exit. The only way out is the deadline.</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

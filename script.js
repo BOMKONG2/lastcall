@@ -244,9 +244,28 @@ function initBlackbox(){
   render();
 }
 
+// ---------- Auth tabs (login.html) ----------
+function initAuthTabs(){
+  var tabs = document.querySelectorAll('.auth-tabs .pill-tab[data-auth]');
+  if(!tabs.length) return;
+  var panels = document.querySelectorAll('[data-auth-panel]');
+
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){t.classList.remove('active');});
+      tab.classList.add('active');
+      var target = tab.getAttribute('data-auth');
+      panels.forEach(function(p){
+        p.style.display = (p.getAttribute('data-auth-panel') === target) ? 'flex' : 'none';
+      });
+    });
+  });
+}
+
 document.addEventListener('DOMContentLoaded', function(){
   initLoungeMatrix();
   initSelfCheckin();
   initMagazineFilter();
   initBlackbox();
+  initAuthTabs();
 });
